@@ -58,8 +58,8 @@ static void sayandexit(int sig)
 {
     time_t t;
     time(&t);
-    fprintf(stderr, "\nsignal %s caught, exiting. %s", 
-	sys_siglist[sig],ctime(&t)) ;
+    //fprintf(stderr, "\nsignal %s caught, exiting. %s",
+    //	sys_siglist[sig],ctime(&t)) ;
     exit(-sig) ;
 }
 
@@ -68,8 +68,8 @@ static void sayandignore(int sig)
 {
     time_t t;
     time(&t);
-    fprintf(stderr, "\nsignal %s caught, ignored. %s", 
-	sys_siglist[sig],ctime(&t)) ;
+    //fprintf(stderr, "\nsignal %s caught, ignored. %s",
+    //	sys_siglist[sig],ctime(&t)) ;
 }
 
 /* Signal handler, exit */

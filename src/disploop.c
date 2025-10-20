@@ -104,7 +104,7 @@ char *dispconvert(const char *str)
 
 #ifndef OS9
 static fd_set active;
-static fd_width = 0;
+static unsigned int fd_width = 0;
 #endif
 
 typedef struct h_s {
